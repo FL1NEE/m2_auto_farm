@@ -1,5 +1,5 @@
 @echo off
-title Metin2 Farm Bot v2.0
+title ЕБАЛ Я ЭТОТ МЕТИН
 echo Starting Metin2 Farm Bot...
 echo.
 py metin2_farm_bot.py
